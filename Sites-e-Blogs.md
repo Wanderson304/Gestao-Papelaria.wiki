@@ -2,3 +2,4 @@
 
 [Vida de Papeleira](https://vidadepapeleira.com.br/inscricao-papelaria-do-zero/) <br>
 [Revista da Papelaria](https://revistadapapelaria.com.br/?utm_source=organic&utm_campaign&utm_medium&utm_content&utm_term&xcod=organichQwK21wXxRhQwK21wXxRhQwK21wXxRhQwK21wXxR&sck=organichQwK21wXxRhQwK21wXxRhQwK21wXxRhQwK21wXxR) <br>
+[Revista da Papelaria](https://www.youtube.com/@RevistadaPapelariaOficial) - Canal Youtube<br>
