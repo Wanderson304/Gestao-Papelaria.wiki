@@ -11,7 +11,7 @@
 [Como Montar uma Papelaria [Plano de negócio, investimento e produtos]](https://www.youtube.com/watch?v=he3ZWLTyDRs) <br>
 [Rotina: Iniciante na papelaria personalizada +Dicas, ( Produção de livro bobbie goods) encomenda.](https://www.youtube.com/watch?v=MLkrp760Cd4) <br>
 [Cartilha de boas praticas para Lanhouse](https://documentos.mpsc.mp.br/portal/conteudo/cao/cij/programas/cartilha_lanhouse-ok-07-12-10.pdf
-) <br>
+) - [[Muito importante]] <br>
 
 
 
