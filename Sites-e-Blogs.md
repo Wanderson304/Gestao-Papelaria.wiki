@@ -4,3 +4,4 @@
 [Revista da Papelaria](https://revistadapapelaria.com.br/?utm_source=organic&utm_campaign&utm_medium&utm_content&utm_term&xcod=organichQwK21wXxRhQwK21wXxRhQwK21wXxRhQwK21wXxR&sck=organichQwK21wXxRhQwK21wXxRhQwK21wXxRhQwK21wXxR) <br>
 [Revista da Papelaria](https://www.youtube.com/@RevistadaPapelariaOficial) - Canal Youtube<br>
 [Maria Almeida](https://www.youtube.com/@MarieneAlmeida/shorts) - Canal Youtube<br>
+[Pequenos Encantos](https://pequenosencantos.com.br/#planos) - Portal de cursos para papelaria <br>
