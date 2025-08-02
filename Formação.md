@@ -16,6 +16,6 @@
 [Curso de encadernação 360º](https://papelarices.com.br/) - [[Profissional]] <br>
 [Cartilha de boas praticas para Lanhouse](https://documentos.mpsc.mp.br/portal/conteudo/cao/cij/programas/cartilha_lanhouse-ok-07-12-10.pdf
 ) - [[Muito importante]] <br>
-
+[Pequenos Encantos](https://pequenosencantos.com.br/#planos) - Faça os cursos de acordo com sua necessidade <br>
 
 
