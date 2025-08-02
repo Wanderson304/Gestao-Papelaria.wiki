@@ -8,4 +8,10 @@
 [Como Criar Um Negócio de Papelaria Personalizada do Zero](https://www.udemy.com/course/como-criar-um-negocio-de-papelaria-personalizada/?srsltid=AfmBOorsB7qqPxDJdNLNYtVbEtThsqNnTGyXbaeGjI6HrhaoRZBeTx0V&couponCode=KEEPLEARNINGBR) <br>
 [Curso Online Papelaria para Apressados](https://cursossilhouettebrasil.com.br/cursos/papelaria-para-apressados) <br>
 
+[Papelaria online e offline: como administrar isso?](https://www.youtube.com/watch?v=FjECFonh7pQ) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
 
