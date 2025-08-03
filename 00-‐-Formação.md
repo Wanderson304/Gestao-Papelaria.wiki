@@ -31,6 +31,7 @@
 [Curso de estampa de canecas](https://www.youtube.com/watch?v=FGfD2rwXDns&list=PL4pyGQnT-G8hrLQXCmQwndfyGT60CJYs0&index=2) <br>
 [SUBLIMAÇÃO em CANECA! Como estampar a Caneca Perfeita!](https://www.youtube.com/watch?v=js7wvJxcOgU) <br>
 [ARTE PARA CANECA NA SUBLIMAÇÃO - INICIANTES | ESCOLA PhD](https://www.youtube.com/watch?v=Al2aV-gYh4E) <br>
+[Curso avançado de estampas](https://www.cursolucrecomsublimacao.com.br/?src=gads&gad_source=1&gad_campaignid=19854000382&gbraid=0AAAAAC_ziOCFzv6_1hErosbl0B80zoAyK&gclid=CjwKCAjwkbzEBhAVEiwA4V-yqo4nqMuaruqP7i-0bFINGJs5D3uIyHvwnQ2_BpEx5ZZDVs_iAXdoJBoCEsgQAvD_BwE) <br>
 
 Sites e Blogs
 
