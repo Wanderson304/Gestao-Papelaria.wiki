@@ -18,4 +18,7 @@
 ) - [[Muito importante]] <br>
 [Pequenos Encantos](https://pequenosencantos.com.br/#planos) - Faça os cursos de acordo com sua necessidade <br>
 
+[Chaveiros personalizados com foto - Gráfica Rápida](https://www.youtube.com/watch?v=DbKxJ6oIb2U) <br>
+[Chaveiro Acrilico - Artes que vendem facil - Produção com margem de lucro alta na Grafica Rapida](https://www.youtube.com/watch?v=w_yuKZ0J85s) <br>
+[Kit Chaveiro Para Foto 3x4 Acrílico Retangular 50 Unidades](https://www.mercadolivre.com.br/chaveiro-para-foto-3x4-acrilico-retangular-50-unidades/p/MLB39450047?pdp_filters=item_id%3AMLB5528124340&from=gshop&matt_tool=48995110&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22603531562&matt_ad_group_id=181244933895&matt_match_type=&matt_network=g&matt_device=c&matt_creative=758138322200&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735128188&matt_product_id=MLB39450047-product&matt_product_partition_id=2429959781261&matt_target_id=aud-1966858076296:pla-2429959781261&cq_src=google_ads&cq_cmp=22603531562&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22603531562&gbraid=0AAAAAD93qcAo2xqWaNCSYXwhS0t6MtmrM&gclid=CjwKCAjw7rbEBhB5EiwA1V49nQN-AOr-adxlA4tv0pqGaTE3nNV7nxoCSDA1nI4-O2bzDKVR84YZYBoCiGgQAvD_BwE) <br>
 
