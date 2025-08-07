@@ -37,3 +37,22 @@ Sites e Blogs
 
 [Forturia Tudo Para Sublimação e DTF](https://www.youtube.com/@Forturia/shorts) <br>
 [Escola PhD de Impressão](https://www.youtube.com/c/EscolaPhDdeImpress%C3%A3o) <br>
+
+**Emplastificação**
+
+[Como Fazer PlastifIcação De Documentos, quais materiais e equipamentos usados](https://www.youtube.com/watch?v=FOMCutrqkYc&t=1s) <br>
+[Laminação a frio sem bolhas e sem rugas usando contact na laminadora](https://www.youtube.com/watch?v=pNW9J-auuvM) <br>
+[LAMINAÇÃO E PLASTIFICAÇÃO, QUAL DIFERENÇA E COMO FAZER](https://www.youtube.com/watch?v=fBw0gz2Hhf0) <br>
+[Plastificação x Laminação : Qual a diferença?](https://www.youtube.com/watch?v=_BHcmianTUE) <br>
+[Como usar plastificadora / como fazer plastificação](https://www.youtube.com/shorts/zq8emBIXgWM) <br>
+[Como plastificar sem plastificadora | Profe Carol](https://www.youtube.com/shorts/-tHROZVe6eI) <br>
+
+Equipamentos e material
+
+[Plastificadora Laminadora Poliseladora A3/a4/a5/a6 Jst](https://www.mercadolivre.com.br/plastificadora-laminadora-poliseladora-a3a4a5a6-jst/p/MLB51981692?pdp_filters=item_id%3AMLB5473780444&from=gshop&matt_tool=14476645&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22090193660&matt_ad_group_id=174661938124&matt_match_type=&matt_network=g&matt_device=c&matt_creative=727914177982&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735098660&matt_product_id=MLB51981692-product&matt_product_partition_id=2389721278743&matt_target_id=aud-1966858076296:pla-2389721278743&cq_src=google_ads&cq_cmp=22090193660&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22090193660&gbraid=0AAAAAD93qcAFmhghlVsRAdQPZDLZajqb5&gclid=CjwKCAjw-svEBhB6EiwAEzSdriId1L6o4yIfw6xgsuqhZWP1nqsdo-Zxn60aaCoail2uqWS5zqHniBoCbPQQAvD_BwE) <br>
+[Kit 100 Capas Protetora Cnh Rg Habilitação Identidade](https://produto.mercadolivre.com.br/MLB-5398962264-kit-100-capas-protetora-cnh-rg-habilitaco-identidade-_JM?matt_tool=72449112&matt_internal_campaign_id=&matt_word=&matt_source=google&matt_campaign_id=22090354460&matt_ad_group_id=173090602076&matt_match_type=&matt_network=g&matt_device=c&matt_creative=727882732704&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=5337995363&matt_product_id=MLB5398962264-188063094175&matt_product_partition_id=2388136767310&matt_target_id=aud-1966858076296:pla-2388136767310&cq_src=google_ads&cq_cmp=22090354460&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22090354460&gbraid=0AAAAAD93qcAhr9WMyVoQAPL-sGV4ybVb-&gclid=CjwKCAjw-svEBhB6EiwAEzSdrmXMKJ8ovrom6284Z2RQnSiu_8S7wA-HRardQeBHebSUB_e7_GwuDRoCNKUQAvD_BwE
+) <br>
+[Plastificação A4 Pouche Brilhante 220x307mm 125mic - 50un](https://produto.mercadolivre.com.br/MLB-4140948791-plastificaco-a4-pouche-brilhante-220x307mm-125mic-50un-_JM#polycard_client=search-nordic&position=42&search_layout=grid&type=item&tracking_id=7f869f9a-c692-4dab-bf93-861d8d09e261&wid=MLB4140948791&sid=search) <br>
+[Plástico para Plastificação Pouch Film A4 Kit 200 Folhas (100*A4, 50*A5, 50*A6) Brilhante](https://www.mercadolivre.com.br/plastico-para-plastificaco-pouch-film-a4-kit-200-folhas-100a4-50a5-50a6-brilhante-resistente-umidade-protege-documentos-fotos-e-materiais-alta-durabilidade/p/MLB48925721?pdp_filters=item_id:MLB5482475776#wid=MLB5482475776&sid=search&is_advertising=true&searchVariation=MLB48925721&backend_model=search-backend&position=1&search_layout=grid&type=pad&tracking_id=7f869f9a-c692-4dab-bf93-861d8d09e261&is_advertising=true&ad_domain=VQCATCORE_LST&ad_position=1&ad_click_id=YzIxNDhjNDktMmI5Mi00NTM4LTljMmMtMmVjOGUzOWY5NTlm
+) <br>
+
