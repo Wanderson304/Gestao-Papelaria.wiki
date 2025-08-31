@@ -37,6 +37,7 @@ Sites e Blogs
 
 [Forturia Tudo Para Sublimação e DTF](https://www.youtube.com/@Forturia/shorts) <br>
 [Escola PhD de Impressão](https://www.youtube.com/c/EscolaPhDdeImpress%C3%A3o) <br>
+[Arteira da Sublimação](https://www.instagram.com/arteiradasublimacao/) - Intagran
 
 **Emplastificação**
 
