@@ -61,3 +61,4 @@ Equipamentos e material
 
 [Curso de Silhouette Studio V3](https://www.youtube.com/watch?v=Id5JN7taTig&list=PLobOCaarUvjLTKpJ7NVMVbIpQaeZA21wl) <br>
 [DOMINE o Silhouette Studio!! Passo a passo para iniciantes AULA COMPLETA DO INICIO AO FIM](https://www.youtube.com/watch?v=Z46b1f7NWzM) <br>
+[Curso de Silhouette Studio V4](https://www.udemy.com/course/silhouette-studio-v4/?utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_Beta_la.PT_Google&utm_source=google&utm_medium=paid-search&portfolio=Brazil&utm_audience=mx&utm_tactic=nb&utm_term=_._ag_164619373626_._ad_706585633178_._kw_&utm_content=g&funnel=Conversion&test=&gad_source=1&gad_campaignid=21497093485&gbraid=0AAAAADROdO2N9S8_9lrrT3wwrdeXqG9k0&gclid=CjwKCAjw7vzOBhBxEiwAc7WNr7krgy-WSKBKBs5amRgzVAX9xUqErkCLL5sqES5lZjI3ieR5ebNkzBoCmQUQAvD_BwE) <br>
