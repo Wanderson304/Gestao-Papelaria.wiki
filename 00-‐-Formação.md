@@ -57,3 +57,7 @@ Equipamentos e material
 [Plástico para Plastificação Pouch Film A4 Kit 200 Folhas (100*A4, 50*A5, 50*A6) Brilhante](https://www.mercadolivre.com.br/plastico-para-plastificaco-pouch-film-a4-kit-200-folhas-100a4-50a5-50a6-brilhante-resistente-umidade-protege-documentos-fotos-e-materiais-alta-durabilidade/p/MLB48925721?pdp_filters=item_id:MLB5482475776#wid=MLB5482475776&sid=search&is_advertising=true&searchVariation=MLB48925721&backend_model=search-backend&position=1&search_layout=grid&type=pad&tracking_id=7f869f9a-c692-4dab-bf93-861d8d09e261&is_advertising=true&ad_domain=VQCATCORE_LST&ad_position=1&ad_click_id=YzIxNDhjNDktMmI5Mi00NTM4LTljMmMtMmVjOGUzOWY5NTlm
 ) <br>
 
+**Máquina de corte Silhouette**
+
+[Curso de Silhouette Studio V3](https://www.youtube.com/watch?v=Id5JN7taTig&list=PLobOCaarUvjLTKpJ7NVMVbIpQaeZA21wl) <br>
+[DOMINE o Silhouette Studio!! Passo a passo para iniciantes AULA COMPLETA DO INICIO AO FIM](https://www.youtube.com/watch?v=Z46b1f7NWzM) <br>
