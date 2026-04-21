@@ -67,7 +67,7 @@ Equipamentos e material
 
 _**Opção de máquina de corte**_
 
-[Máquina De Corte Digital - Branca](https://www.mercadolivre.com.br/silhouette-cameo-5-alpha--maquina-de-corte-digital--branca/up/MLBU3641230291#polycard_client=recommendations_vip-pads-up&reco_backend=recomm_platform_base_pads_ron_marketplace&wid=MLB4339117443&reco_model=rk_ent_v2_retsys_ads&reco_client=vip-pads-up&reco_item_pos=0&reco_backend_type=low_level&reco_id=f2b997cc-148d-4b82-8a90-102ab5bd07ce&sid=recos&is_advertising=true&ad_domain=VIPDESKTOP_UP&ad_position=1&ad_click_id=YTVmMzFkMDItMjgyYy00OTgwLWE1YmItMTEwMWExY2QzMDJm) <br>
+[Máquina De Corte Digital - Branca](https://www.mercadolivre.com.br/silhouette-cameo-5-alpha-plotter-de-recorte-profissional/p/MLB65197518#polycard_client=search-desktop&search_layout=grid&position=10&type=product&tracking_id=8863ddf1-2c71-4b50-a622-2907fc5568bc&wid=MLB6243937054&sid=search) <br>
 
 **Botons e fotos imã**
 
