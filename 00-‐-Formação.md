@@ -69,13 +69,14 @@ _**Opção de máquina de corte**_
 
 [Máquina De Corte Digital - Branca](https://www.mercadolivre.com.br/silhouette-cameo-5-alpha--maquina-de-corte-digital--branca/up/MLBU3641230291#polycard_client=recommendations_vip-pads-up&reco_backend=recomm_platform_base_pads_ron_marketplace&wid=MLB4339117443&reco_model=rk_ent_v2_retsys_ads&reco_client=vip-pads-up&reco_item_pos=0&reco_backend_type=low_level&reco_id=f2b997cc-148d-4b82-8a90-102ab5bd07ce&sid=recos&is_advertising=true&ad_domain=VIPDESKTOP_UP&ad_position=1&ad_click_id=YTVmMzFkMDItMjgyYy00OTgwLWE1YmItMTEwMWExY2QzMDJm) <br>
 
-**Botons - fotos imã**
+**Botons e fotos imã**
 
 [BOTTONS! TUDO OQUE VOCÊ PRECISA SABER PARA FAZER | Prensa Chigueto](https://www.youtube.com/watch?v=myqifCGhkOA) <br>
 [Matriz e Insumos para a maquina de botton chinesa, quais são compatíveis ?](https://www.youtube.com/watch?v=iduos7ARLDk) <br>
 [EXPLICA AI KIT BUTTON](https://www.youtube.com/watch?v=i9EE0jzeB80)  - Muito importante<br>
 [Como usar prensa, máquina para fazer botton foto imã de geladeira quadrado](https://www.youtube.com/watch?v=Nf51E7wNwlg) - BASE <br>
 [Minicurso Ímã de Geladeira](https://hotmart.com/pt-br/marketplace/produtos/mini-curso-ima-de-geladeira/W100136497O) - sem precisar de máquina<br>
+[Método Botons que vendem](https://hotmart.com/pt-br/marketplace/produtos/metodo-botons-que-vendem/V104691739L?fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn8-o9p0-ksZxtFxb-h7I5jK3QVYqlIl0cHZOwlQFL_QIoGwHcgiDM5r7M4jU_aem_DRLQ6EVXj1NdVhsda6vsjA&utm_medium=social&utm_source=ig&utm_content=link_in_bio) <br>
 
 _**Opção de máquina**_
 
