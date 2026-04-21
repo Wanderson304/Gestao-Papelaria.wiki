@@ -75,6 +75,7 @@ _**Opção de máquina de corte**_
 [Matriz e Insumos para a maquina de botton chinesa, quais são compatíveis ?](https://www.youtube.com/watch?v=iduos7ARLDk) <br>
 [EXPLICA AI KIT BUTTON](https://www.youtube.com/watch?v=i9EE0jzeB80)  - Muito importante<br>
 [Como usar prensa, máquina para fazer botton foto imã de geladeira quadrado](https://www.youtube.com/watch?v=Nf51E7wNwlg) - BASE <br>
+[Minicurso Ímã de Geladeira](https://hotmart.com/pt-br/marketplace/produtos/mini-curso-ima-de-geladeira/W100136497O) - sem precisar de máquina<br>
 
 _**Opção de máquina**_
 
