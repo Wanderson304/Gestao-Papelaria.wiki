@@ -82,5 +82,9 @@ _**Opção de máquina**_
 [Kit De Máquina De Ímã Fotográfico Para Fazer Botões 50*50mm](https://www.mercadolivre.com.br/kit-de-maquina-de-ima-fotografico-para-fazer-botoes-5050mm/up/MLBU3870599107#polycard_client=recommendations_vip-pads-up&wid=MLB4575197979&sid=recos&reco_backend=recomm_platform_base_pads_ron_marketplace&reco_model=rk_ent_v2_retsys_ads&reco_client=vip-pads-up&reco_item_pos=0&reco_backend_type=low_level&reco_id=89dab653-785b-4f6b-826f-a93ab671579b&is_advertising=true&ad_domain=VIPDESKTOP_UP&ad_position=1&ad_click_id=MjU0NTg1ZTMtY2RjMy00YWQ5LWE4OGMtOWIwMzNiOWUzZGYw) <br>
 [Kit 45 Ímã De Sublimação Geladeira E Adesivo Para Diy Foto](https://shopee.com.br/product/1629582418/23294528111?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMRvS3L9OTXdZ5FJNxILig8p7lQ7pNpXYtdZAbsM8MQrkGmzJ0eOQRwaQfuYgAF9FAqYvxRTQ9oVrOjPOJqmNpcGhlcnRleHTEdAAAAAyOgJXXRoEaK07YM30qcLoCrVevot-zbTPm1N1kyHMXlxZN3U0zEwR2KiF5HcejXrjfGEaKEtiBOcy4g5krHhUfEUG0atasdnsNkaM3Oo9P65BBQmmO-DJosqve9yVsX8IeJKxQIP4RPLanahBVLk5W&gad_source=1&gad_campaignid=23311665483&gbraid=0AAAAACoEtRkUShcNeTip5wxwnkUF6osiu&gclid=CjwKCAjwnZfPBhAGEiwAzg-VzP8-Q623eKFesKl1AesnKOxVVoIduAW32FmXCoeBpZAjlN864MgG8xoCF-gQAvD_BwE) <br>
 
+**Ideia virais**
+
+[Boton de personagem](https://www.instagram.com/reel/DXKHY-Nkceq/) KI POP <br>
+
 
 
