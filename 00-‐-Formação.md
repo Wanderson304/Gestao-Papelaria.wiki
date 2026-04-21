@@ -76,6 +76,7 @@ _**Opção de máquina de corte**_
 [EXPLICA AI KIT BUTTON](https://www.youtube.com/watch?v=i9EE0jzeB80)  - Muito importante<br>
 [Como usar prensa, máquina para fazer botton foto imã de geladeira quadrado](https://www.youtube.com/watch?v=Nf51E7wNwlg) - BASE <br>
 [Minicurso Ímã de Geladeira](https://hotmart.com/pt-br/marketplace/produtos/mini-curso-ima-de-geladeira/W100136497O) - sem precisar de máquina<br>
+[Curso de Ímãs da Iza](https://giftsdaisa.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnIy923iotp1e1EBGafkld1-mewGULvZq2Q4SHJgbhPrPxpUYqZpM4iIgNl7o_aem_6EtXXv8pI_R2hErSgaHPaA) - [[TOP]] - [Instagram](https://www.instagram.com/giftsdaisa/reels/) <br>
 [Método Botons que vendem](https://hotmart.com/pt-br/marketplace/produtos/metodo-botons-que-vendem/V104691739L?fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn8-o9p0-ksZxtFxb-h7I5jK3QVYqlIl0cHZOwlQFL_QIoGwHcgiDM5r7M4jU_aem_DRLQ6EVXj1NdVhsda6vsjA&utm_medium=social&utm_source=ig&utm_content=link_in_bio) <br>
 
 _**Opção de máquina**_
