@@ -1,3 +1,4 @@
 **Ferramentas**
 
 [Guilhotina Semi Industrial 400 Folhas Tamanho A3 Grande](https://www.mercadolivre.com.br/guilhotina-semi-industrial-400-folhas-tamanho-a3-grande/p/MLB27117597?matt_event_ts=1776811438117&matt_d2id=4806ca0a-32ba-4786-84cf-2c3592d19b6c&matt_tracing_id=1e1e6824-5ddb-4c42-8181-e2577fc38d3d#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=72e0e936-06e2-491f-8786-c708bf78c2d4&tracking_id=1f30c721-e6a6-48db-9187-e62dcd2baff9&wid=MLB3457514409&sid=recos&c_id=/home/card-featured/element&c_uid=cbca2dd2-7ca1-4def-84df-83b794df8617) <br>
+[Kit Plastificadora A4 + Guilhotina A4 Trava 10 Folhas](https://produto.mercadolivre.com.br/MLB-4052958511-kit-plastificadora-a4-guilhotina-a4-trava-10-folhas-_JM?attributes=VOLTAGE%3AMjIwVg%3D%3D&picker=true&searchVariation=187819485407&quantity=1) <br>
