@@ -68,3 +68,17 @@ Equipamentos e material
 _**Opção de máquina de corte**_
 
 [Máquina De Corte Digital - Branca](https://www.mercadolivre.com.br/silhouette-cameo-5-alpha--maquina-de-corte-digital--branca/up/MLBU3641230291#polycard_client=recommendations_vip-pads-up&reco_backend=recomm_platform_base_pads_ron_marketplace&wid=MLB4339117443&reco_model=rk_ent_v2_retsys_ads&reco_client=vip-pads-up&reco_item_pos=0&reco_backend_type=low_level&reco_id=f2b997cc-148d-4b82-8a90-102ab5bd07ce&sid=recos&is_advertising=true&ad_domain=VIPDESKTOP_UP&ad_position=1&ad_click_id=YTVmMzFkMDItMjgyYy00OTgwLWE1YmItMTEwMWExY2QzMDJm) <br>
+
+**Botons - fotos imã**
+
+[BOTTONS! TUDO OQUE VOCÊ PRECISA SABER PARA FAZER | Prensa Chigueto](https://www.youtube.com/watch?v=myqifCGhkOA) <br>
+[Matriz e Insumos para a maquina de botton chinesa, quais são compatíveis ?](https://www.youtube.com/watch?v=iduos7ARLDk) <br>
+[EXPLICA AI KIT BUTTON](https://www.youtube.com/watch?v=i9EE0jzeB80)  - Muito importante<br>
+[Como usar prensa, máquina para fazer botton foto imã de geladeira quadrado](https://www.youtube.com/watch?v=Nf51E7wNwlg) - BASE <br>
+
+_**Opção de máquina**_
+
+[Kit De Máquina De Ímã Fotográfico Para Fazer Botões 50*50mm](https://www.mercadolivre.com.br/kit-de-maquina-de-ima-fotografico-para-fazer-botoes-5050mm/up/MLBU3881324918?pdp_filters=item_id%3AMLB4575188131&from=gshop&matt_tool=79722229&matt_word=&matt_source=google&matt_campaign_id=22090193708&matt_ad_group_id=194474619114&matt_match_type=&matt_network=g&matt_device=c&matt_creative=792355615140&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=5698211060&matt_product_id=MLBU3881324918&matt_product_partition_id=2454527962014&matt_target_id=aud-1966009190540:pla-2454527962014&cq_src=google_ads&cq_cmp=22090193708&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22090193708&gbraid=0AAAAAD93qcAucq-PKNqng05AReG7AC_JR&gclid=CjwKCAjwnZfPBhAGEiwAzg-VzMHbFlLQXwhomqYA3XwlPFBRbL55hA94zkIR4wG4mph3h5VfAKOqIRoCpO0QAvD_BwE) <br>
+
+
+
