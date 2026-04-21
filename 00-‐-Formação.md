@@ -84,7 +84,7 @@ _**Opção de máquina**_
 
 _**Ideia virais**_
 
-[Boton de personagem](https://www.instagram.com/reel/DXKHY-Nkceq/) KI POP <br>
+[Boton de personagem](https://www.instagram.com/reel/DXKHY-Nkceq/) - KI POP <br>
 
 
 
