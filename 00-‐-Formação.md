@@ -67,6 +67,7 @@ Equipamentos e material
 
 _**Opção de máquina de corte**_
 
+[Silhouette Cameo 5 vale a pena o investimento? Análise completa 2026](https://www.youtube.com/watch?v=_AxiexJigqE) <br>
 [Máquina De Corte Digital - Branca](https://www.mercadolivre.com.br/silhouette-cameo-5-alpha-plotter-de-recorte-profissional/p/MLB65197518#polycard_client=search-desktop&search_layout=grid&position=10&type=product&tracking_id=8863ddf1-2c71-4b50-a622-2907fc5568bc&wid=MLB6243937054&sid=search) <br>
 
 **Botons e fotos imã**
