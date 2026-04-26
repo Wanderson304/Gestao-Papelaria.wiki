@@ -67,14 +67,6 @@ Equipamentos e material
 [DOMINE o Silhouette Studio!! Passo a passo para iniciantes AULA COMPLETA DO INICIO AO FIM](https://www.youtube.com/watch?v=Z46b1f7NWzM) <br>
 [Curso de Silhouette Studio V4](https://www.udemy.com/course/silhouette-studio-v4/?utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_Beta_la.PT_Google&utm_source=google&utm_medium=paid-search&portfolio=Brazil&utm_audience=mx&utm_tactic=nb&utm_term=_._ag_164619373626_._ad_706585633178_._kw_&utm_content=g&funnel=Conversion&test=&gad_source=1&gad_campaignid=21497093485&gbraid=0AAAAADROdO2N9S8_9lrrT3wwrdeXqG9k0&gclid=CjwKCAjw7vzOBhBxEiwAc7WNr7krgy-WSKBKBs5amRgzVAX9xUqErkCLL5sqES5lZjI3ieR5ebNkzBoCmQUQAvD_BwE) <br>
 
-_**Opção de máquina de corte**_
-
-[Silhouette Cameo 5 vale a pena o investimento? Análise completa 2026](https://www.youtube.com/watch?v=_AxiexJigqE) <br>
-[Máquina De Corte Digital - Branca](https://www.mercadolivre.com.br/silhouette-cameo-5-alpha-plotter-de-recorte-profissional/p/MLB65197518#polycard_client=search-desktop&search_layout=grid&position=10&type=product&tracking_id=8863ddf1-2c71-4b50-a622-2907fc5568bc&wid=MLB6243937054&sid=search) <br>
-[Máquina Plotter Recorte Brother Scanncut Scanner](https://www.mercadolivre.com.br/maquina-plotter-recorte-brother-scanncut-scanner-110v-sdx125/up/MLBU1130564499#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=2&type=product&tracking_id=e552dfc8-dc6a-48cc-9022-1313a3ebe9ce&wid=MLB3455964636&sid=search) <br>
-[Bannercut Campro Craft](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) - [[Para começar]] - [Detalhes](https://bannercut.com.br/plotter-de-recorte-bannercut-campro-craft/) <br>
-[Plotter de recorte bannercut campro a3 Pro](https://bannerjet.com.br/plotter-de-recorte-bannercut-campro-a3-pro/) - [[Profissional]] <br>
-
 **Botons e fotos imã**
 
 [BOTTONS! TUDO OQUE VOCÊ PRECISA SABER PARA FAZER | Prensa Chigueto](https://www.youtube.com/watch?v=myqifCGhkOA) <br>
