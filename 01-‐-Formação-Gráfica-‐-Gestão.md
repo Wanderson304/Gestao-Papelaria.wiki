@@ -6,4 +6,4 @@
 
 **Outros**
 
-[9 MÁQUINAS Indispensáveis para sua Gráfica Rápida](https://www.youtube.com/watch?v=zS5NwU70O0g) <br>
+[9 MÁQUINAS Indispensáveis para sua Gráfica Rápida](https://www.youtube.com/watch?v=zS5NwU70O0g) -[[BASE]] <br>
