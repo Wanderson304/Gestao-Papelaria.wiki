@@ -93,5 +93,9 @@ _**Ideia virais**_
 
 [Boton de personagem](https://www.instagram.com/reel/DXKHY-Nkceq/) - KI POP <br>
 
+**Outros**
+
+[ETIQUETAS ESCOLARES LUCRATIVAS 2026](https://www.youtube.com/watch?v=BzYX_Vaxk-8) <br>
+
 
 
