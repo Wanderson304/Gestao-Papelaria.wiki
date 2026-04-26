@@ -69,6 +69,7 @@ _**Opção de máquina de corte**_
 
 [Silhouette Cameo 5 vale a pena o investimento? Análise completa 2026](https://www.youtube.com/watch?v=_AxiexJigqE) <br>
 [Máquina De Corte Digital - Branca](https://www.mercadolivre.com.br/silhouette-cameo-5-alpha-plotter-de-recorte-profissional/p/MLB65197518#polycard_client=search-desktop&search_layout=grid&position=10&type=product&tracking_id=8863ddf1-2c71-4b50-a622-2907fc5568bc&wid=MLB6243937054&sid=search) <br>
+[Máquina Plotter Recorte Brother Scanncut Scanner](https://www.mercadolivre.com.br/maquina-plotter-recorte-brother-scanncut-scanner-110v-sdx125/up/MLBU1130564499#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=2&type=product&tracking_id=e552dfc8-dc6a-48cc-9022-1313a3ebe9ce&wid=MLB3455964636&sid=search) <br>
 [Plotter de recorte bannercut campro a3 Pro](https://bannerjet.com.br/plotter-de-recorte-bannercut-campro-a3-pro/) -[[Profissional]] <br>
 
 **Botons e fotos imã**
