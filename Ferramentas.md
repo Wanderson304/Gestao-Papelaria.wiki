@@ -1,5 +1,6 @@
 **Ferramentas**
 
+[]() <br>
 [Guilhotina Semi Industrial 400 Folhas Tamanho A3 Grande](https://www.mercadolivre.com.br/guilhotina-semi-industrial-corta-ate-400-fls-75g--tam-a3/up/MLBU1770912689#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=10&type=product&tracking_id=cde4df9e-b4f0-4055-9fa5-94c3423d8bf4&wid=MLB1104396274&sid=search) [[Comprar]] <br>
 [Kit Plastificadora A4 + Guilhotina A4 Trava 10 Folhas](https://produto.mercadolivre.com.br/MLB-4052958511-kit-plastificadora-a4-guilhotina-a4-trava-10-folhas-_JM?attributes=VOLTAGE%3AMjIwVg%3D%3D&picker=true&searchVariation=187819485407&quantity=1) <br>
 [Plastificadora e Laminadora A3 A4 A5 A6](https://www.mercadolivre.com.br/plastificadora-laminadora-a4-a3-9-em-1-com-cortador-e-arredondador-33cm-600w-laminaco-quente-frio-anti-atolamento-ideal-para-professores-escritorio-e-artesanato/p/MLB45226244#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=10&type=product&tracking_id=574b6c47-ff97-4339-94bd-48a0486b90b6&wid=MLB5745736460&sid=search) - [[Comprar]] <br>
