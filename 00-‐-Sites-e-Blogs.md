@@ -8,3 +8,8 @@
 [Pequenos Encantos](https://pequenosencantos.com.br/#planos) - Portal de cursos para papelaria <br>
 [Thiaraney](https://www.pagina.thiaraney.com.br/) - Curso de desenhos 3D e caixinhas - [[TOP]]  <br>
 [Bannerjet](https://bannerjet.com.br/) - Venda de máquina de corte <br>
+
+**Usar como exemplos**
+
+[Play na grafica](https://www.youtube.com/@playnagrafica) <br>
+[Printe Arte Impressos](https://www.youtube.com/@PrinteArteImpressos) <br>
