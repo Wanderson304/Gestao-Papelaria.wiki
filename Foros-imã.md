@@ -4,6 +4,12 @@ _**Papel foto**_
 
 [Fotos imam exemplo](https://www.instagram.com/p/DXWqbxhjeED/?hl=pt-br) <br>
 [Minicurso Ímã de Geladeira](https://hotmart.com/pt-br/marketplace/produtos/mini-curso-ima-de-geladeira/W100136497O) - sem precisar de máquina<br>
+[Imã de geladeira sem máquina](https://www.youtube.com/shorts/576MpXXhZi0) - Sem máquina <br>
+[Recorte de imã de geladeira na scancut ](https://www.youtube.com/shorts/dMBJKfOOHkg) - Sem máquina <br>
+[Passo a Passo para Criar Imãs de Geladeira Estilo Polaroid ](https://www.youtube.com/watch?v=qDWC2QLwtJ4) - Sem máquina <br>
+[Aprenda a fazer imã de geladeira resinado em MDF](https://www.youtube.com/watch?v=Pp_cQBbBvxg) - [[TOP]] <br>
+[Como fazer fotos Polaroid com Imã fácil e rápido](https://www.youtube.com/watch?v=4Vuo9AeAjwE) <br>
+[Ímã de Geladeira 3D Personalizado Com Sua Foto](https://www.youtube.com/watch?v=W_zU2GxmRl8) <br>
 
 _**Botton**_
 
