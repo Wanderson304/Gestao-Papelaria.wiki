@@ -13,7 +13,7 @@
 [Bannercut](https://bannercut.com.br/plotters-de-recorete-para-sua-empresa/) <br>
 [Bannerjet](https://bannerjet.com.br/) - Venda de máquina de corte <br>
 
-**Usar como exemplos**
+**Usar como exemplos cursos e mentorias**
 
-[Play na grafica](https://www.youtube.com/@playnagrafica) <br>
-[Printe Arte Impressos](https://www.youtube.com/@PrinteArteImpressos) <br>
+[Play na grafica](https://www.youtube.com/@playnagrafica) - [[TOP]] <br>
+[Printe Arte Impressos](https://www.youtube.com/@PrinteArteImpressos) - [[TOP]] <br>
