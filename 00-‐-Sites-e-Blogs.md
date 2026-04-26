@@ -6,4 +6,5 @@
 [Revista da Papelaria](https://www.youtube.com/@RevistadaPapelariaOficial) - Canal Youtube<br>
 [Maria Almeida](https://www.youtube.com/@MarieneAlmeida/shorts) - Canal Youtube<br>
 [Pequenos Encantos](https://pequenosencantos.com.br/#planos) - Portal de cursos para papelaria <br>
-[Thiaraney](https://www.pagina.thiaraney.com.br/) - Curso de desenhos 3D e caixinhas <br>
+[Thiaraney](https://www.pagina.thiaraney.com.br/) - Curso de desenhos 3D e caixinhas - [[TOP]]  <br>
+[Bannerjet](https://bannerjet.com.br/) - Venda de máquina de corte <br>
