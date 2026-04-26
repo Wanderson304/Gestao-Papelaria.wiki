@@ -10,6 +10,7 @@ _**Papel foto**_
 [Aprenda a fazer imã de geladeira resinado em MDF](https://www.youtube.com/watch?v=Pp_cQBbBvxg) - [[TOP]] <br>
 [Como fazer fotos Polaroid com Imã fácil e rápido](https://www.youtube.com/watch?v=4Vuo9AeAjwE) <br>
 [Ímã de Geladeira 3D Personalizado Com Sua Foto](https://www.youtube.com/watch?v=W_zU2GxmRl8) <br>
+[Fotos Polaroid (Tipo de papel, tinta, laminação, corte e preço) Aprenda Como Fazer](https://www.youtube.com/watch?v=LgWmJx9lIaY) <br>
 
 _**Botton**_
 
