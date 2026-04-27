@@ -6,4 +6,8 @@
 
 **Outros**
 
-[9 MÁQUINAS Indispensáveis para sua Gráfica Rápida](https://www.youtube.com/watch?v=zS5NwU70O0g) -[[BASE]] <br>
+[9 MÁQUINAS Indispensáveis para sua Gráfica Rápida](https://www.youtube.com/watch?v=zS5NwU70O0g) - [[BASE]] <br>
+[Tinta corante ou Pigmentada](https://www.youtube.com/watch?v=LviVAk5dZjA) - [[BASE]] <br>
+[Saiba quando colocar tinta pigmentada na sua impressora](https://www.youtube.com/watch?v=G-Z1vCFk_nE) - [[BASE]] <br>
+[Impressora Laser ou Jato de Tinta? Qual usar na gráfica rápida](https://www.youtube.com/watch?v=RT8PubSalxU) <br>
+
