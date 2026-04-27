@@ -2,6 +2,7 @@
 
 [Diferença de emplastificação quente e fria](https://www.instagram.com/reels/DURWHRNj4e0/) - [[BASE]] <br>
 [Como ter o brilho do glossy em outros papéis?](https://www.instagram.com/?hl=pt-br) - [[BASE]] <br>
+[Dica de plastificação](https://www.youtube.com/watch?v=siT9JCtBex8) <br>
 
 **Opção de máquinas**
 
