@@ -18,6 +18,7 @@
 [Cartilha de boas praticas para Lanhouse](https://documentos.mpsc.mp.br/portal/conteudo/cao/cij/programas/cartilha_lanhouse-ok-07-12-10.pdf
 ) - [[Muito importante]] <br>
 [Curso de encadernação - Personalizada](https://pap.prilimapersonalizados.com.br/encadernastart-5) <br>
+[Curso avançado de papelaria](https://lembrancinhasdefestas.com.br/?xcod=InstagramBio) <br>
 [Pequenos Encantos](https://pequenosencantos.com.br/#planos) - Faça os cursos de acordo com sua necessidade <br>
 
 **Personalizados - Chaveiros**
