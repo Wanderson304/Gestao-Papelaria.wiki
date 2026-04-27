@@ -3,6 +3,7 @@
 [Faça Crachás com qualquer impressora e fature alto na sua gráfica - Tutorial e dicas](https://www.youtube.com/watch?v=6YRv7bS8l20) <br>
 [Curso crachá para AUTISTA - TDHA - GIRASSOL - EPILEPSIA](https://artianeoficial.com.br/combodecarteirinhaseditaveis/?utm_source=an-facebook+&utm_medium=ads+&utm_campaign=combo-carteirinha&utm_content=an-videopostadodofeedinsta&utm_id=120245213953290736&utm_term=120245213953280736&fbclid=PAaWdyZARVN0tleHRuA2FlbQEwAGFkaWQBqzKB4qpwIHNydGMGYXBwX2lkDDI1NjI4MTA0MDU1OAABp3Ag-gqdl03dDPWZmHyPetehFbgmfqzpKyic4775x8xy-xqK4aolYipYUYSK_aem_SqP63NxdgwWcxf69skjlKg) <br>
 [Crachá Autista + Cordão Autismo + Pulseira Exclusiva](https://produto.mercadolivre.com.br/MLB-3800815964-01-cracha-autista-cordo-autismo-pulseira-exclusiva-_JM?matt_tool=40132554&matt_word=&matt_source=google&matt_campaign_id=23740812223&matt_ad_group_id=200874024931&matt_match_type=&matt_network=g&matt_device=c&matt_creative=804370644166&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=774753777&matt_product_id=MLB3800815964&matt_product_partition_id=2470634099465&matt_target_id=pla-2470634099465&cq_src=google_ads&cq_cmp=23740812223&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=23740812223&gbraid=0AAAAAD93qcDrqlI6BUN-ONSVm-P0FACue&gclid=CjwKCAjwwJzPBhBREiwAJfHRnXi8FC_JGGSXL2Fv0fpF8mUaeL4KVyoV53Ck1mL0htDn5tIUYn6CcxoCEEIQAvD_BwE) <br>
+[Crachá com plastificação Polaseal - Personagens](https://www.youtube.com/watch?v=ulcD0P6h0Lk) - [[TOP]] <br>
 
 **Cartões**
 
