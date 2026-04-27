@@ -2,14 +2,17 @@
 
 [LAMINAÇÃO E PLASTIFICAÇÃO, QUAL DIFERENÇA E COMO FAZER](https://www.youtube.com/watch?v=fBw0gz2Hhf0) <br>
 [Plastificação ou laminação? Entenda a diferença](https://www.youtube.com/watch?v=oFnn9NwraLs) <br>
-
+[Plastificação x Laminação : Qual a diferença?](https://www.youtube.com/watch?v=_BHcmianTUE) <br>
 [Conheça Tudo Sobre Polaseal para Plastificação](https://www.youtube.com/watch?v=s5qxGTEbJhc) <br>
-[]() <br>
-[]() <br>
 
 [Diferença de emplastificação quente e fria](https://www.instagram.com/reels/DURWHRNj4e0/) - [[BASE]] <br>
 [Como ter o brilho do glossy em outros papéis?](https://www.instagram.com/?hl=pt-br) - [[BASE]] <br>
 [Dica de plastificação](https://www.youtube.com/watch?v=siT9JCtBex8) <br>
+
+**Laminação**
+
+[Como fazer uma laminação a quente sem rugas com BOPP holográfico](https://www.youtube.com/watch?v=6cHqjf5Ybg0) <br>
+[COMO USAR A LAMINADORA MAZZILLI • Bopp, foil e refile](https://www.youtube.com/watch?v=Q1L8a3AkeHQ) <br>
 
 **Opção de máquinas**
 
