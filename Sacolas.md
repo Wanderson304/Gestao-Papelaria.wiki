@@ -10,6 +10,7 @@
 [Como faço minhas sacolas de papel personalizadas, usando uma impressora comum no papel A4](https://www.youtube.com/watch?v=8g1rhIu4oRE) <br>
 [Criando suas primeiras sacolas personalizadas no CANVA (Passo a Passo)](https://www.youtube.com/watch?v=L_DPSdM25NQ) <br>
 [Como fazer sacola de papel personalizada com sua marca!](https://www.youtube.com/watch?v=EtL_v4rele8) <br>
+[COMO FAZER SACOLAS DE PAPEL PERSONALIZADA](https://www.youtube.com/watch?v=RFnSUnpe4mc) <br>
 
 **Outros**
 
