@@ -13,6 +13,7 @@
 [Curso Livro de Colorir](https://pequenosencantos.com.br/produto/livro-de-colorir/) <br>
 [Curso Pocket Papelaria Personalizada - Criando Etiquetas Escolares, Adesivos e Tags Para ScanNCut e Tesouretes](https://hotmart.com/pt-br/marketplace/produtos/curso-pocket-papelaria-personalizada-criando-etiquetas-escolares-adesivos-e-tags-para-scanncut-e-tesouretes/J78060407L) <br>
 [Curso + Kits Festas Prontos](https://aulas.querofazerfestas.com.br/pt-br/club/querofazerfestas/products/6996108?access_source=hub_product_details) - Acesso na conta Hotmart - Wanderson Silva - [[Já ta pago]] <br>
+[Curso Papelaria Personalizada](https://sonhartepersonalizados.com.br/?ref=L95154347X) <br>
 
 [Introdução a Encadernação com Espiral](https://pequenosencantos.com.br/produto/introducao-a-encadernacao-com-espiral-acesse-ja/?srsltid=AfmBOoqF37VMg5tFWWYH__W0BFVcd5Y_QqMPo8YoFXuIAUTLMMJifv_S) <br>
 [Curso de encadernação 360º](https://papelarices.com.br/) - [[Profissional]] <br>
