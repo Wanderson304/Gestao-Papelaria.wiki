@@ -23,6 +23,7 @@
 [Curso avançado de papelaria](https://lembrancinhasdefestas.com.br/?xcod=InstagramBio) <br>
 [Pequenos Encantos](https://pequenosencantos.com.br/#planos) - Faça os cursos de acordo com sua necessidade <br>
 [Quanto Custa Começar na Papelaria Personalizada](https://www.youtube.com/watch?v=TiK9kUNE67M) - [[BASE]] <br>
+[Curso venda de Papelaria na Shopee](https://maisaalmeida.com/mso/?utm_source=Bio&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnWZctZkv73XBRBXtnLLs9gGZP3et1jwQCTY0AN_ZldGOUlHLyNhVF58wfHBA_aem_R_NQy5Cw1uMXBNRETMzztA) <br>
 
 **Personalizados - Chaveiros**
 
