@@ -22,6 +22,7 @@
 [Curso de encadernação - Personalizada](https://pap.prilimapersonalizados.com.br/encadernastart-5) <br>
 [Curso avançado de papelaria](https://lembrancinhasdefestas.com.br/?xcod=InstagramBio) <br>
 [Pequenos Encantos](https://pequenosencantos.com.br/#planos) - Faça os cursos de acordo com sua necessidade <br>
+[Quanto Custa Começar na Papelaria Personalizada](https://www.youtube.com/watch?v=TiK9kUNE67M) - [[BASE]] <br>
 
 **Personalizados - Chaveiros**
 
