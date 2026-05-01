@@ -8,6 +8,7 @@
 [Sacola de Papel na corte e vinco / produção de 100 unidades / impressora comum / tinta corante](https://www.youtube.com/watch?v=ap0uHmoh8rs) <br>
 [COMO FAZER SACOLA TAMANHO A3 NA IMPRESSORA A4 - PASSO A PASSO](https://www.youtube.com/watch?v=53Au4q-De2A) <br>
 [Sacola de Papel na corte e vinco / produção de 100 unidades / impressora comum / tinta corante](https://www.youtube.com/watch?v=ap0uHmoh8rs&t=26s) - [[BASE]] <br>
+[Como fazer Sacolinha de papel em 10 minutos !! Renda extra com papelaria !](https://www.youtube.com/watch?v=vtVFa7PD9dQ) <br>
 
 [Como faço minhas sacolas de papel personalizadas, usando uma impressora comum no papel A4](https://www.youtube.com/watch?v=8g1rhIu4oRE) <br>
 [Criando suas primeiras sacolas personalizadas no CANVA (Passo a Passo)](https://www.youtube.com/watch?v=L_DPSdM25NQ) <br>
@@ -18,6 +19,7 @@
 [QUAL COMPRAR MEIA FACA OU FACA INTERIRA PARA FAZER SUAS SACOLAS PERSONALIZADAS](https://www.youtube.com/watch?v=WthEoI-tMok) <br>
 [Medidas de Facas de Corte e Vinco e Impressoras: O Que Você Precisa Saber!](https://www.youtube.com/watch?v=62yarUR6MUU) <br>
 [Comprei a CORTE e VINCO | Testando as Facas | Primeiras Impressões](https://www.youtube.com/watch?v=m74Vf2b_EYw) <br>
+
 
 **Outros**
 
