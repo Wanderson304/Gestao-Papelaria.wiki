@@ -46,12 +46,7 @@ Sites e Blogs
 
 **Emplastificação**
 
-[Como Fazer PlastifIcação De Documentos, quais materiais e equipamentos usados](https://www.youtube.com/watch?v=FOMCutrqkYc&t=1s) <br>
-[Laminação a frio sem bolhas e sem rugas usando contact na laminadora](https://www.youtube.com/watch?v=pNW9J-auuvM) <br>
-[LAMINAÇÃO E PLASTIFICAÇÃO, QUAL DIFERENÇA E COMO FAZER](https://www.youtube.com/watch?v=fBw0gz2Hhf0) <br>
-[Plastificação x Laminação : Qual a diferença?](https://www.youtube.com/watch?v=_BHcmianTUE) <br>
-[Como usar plastificadora / como fazer plastificação](https://www.youtube.com/shorts/zq8emBIXgWM) <br>
-[Como plastificar sem plastificadora | Profe Carol](https://www.youtube.com/shorts/-tHROZVe6eI) <br>
+[Home](https://github.com/Wanderson304/Gestao-Papelaria/wiki/Emplastifica%C3%A7%C3%A3o) <br>
 
 Equipamentos e material
 
