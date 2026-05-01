@@ -15,6 +15,7 @@
 [Como fazer sacola de papel personalizada com sua marca!](https://www.youtube.com/watch?v=EtL_v4rele8) <br>
 [COMO FAZER SACOLAS DE PAPEL PERSONALIZADA](https://www.youtube.com/watch?v=RFnSUnpe4mc) <br>
 [Como fazer SACOLAS PERSONALIZADAS - Passo a Passo -Faça você mesmo](https://www.youtube.com/watch?v=gTjjx9NC0SM) <br>
+[Impressão em sacola e embalagem kraft - Epson WorkForce](https://www.youtube.com/watch?v=84V5Q130V6w) <br>
 
 [COMO CORTAR PERSONALZADOS E SACOLINHAS NA MÁQUINA DE CORTE E VINCO](https://www.youtube.com/watch?v=JzlPULC4gug) <br>
 [QUAL COMPRAR MEIA FACA OU FACA INTERIRA PARA FAZER SUAS SACOLAS PERSONALIZADAS](https://www.youtube.com/watch?v=WthEoI-tMok) <br>
