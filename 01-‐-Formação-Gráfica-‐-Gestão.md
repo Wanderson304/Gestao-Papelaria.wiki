@@ -6,6 +6,7 @@
 
 **Outros**
 
+[Quanto Custa Começar na Papelaria Personalizada](https://www.youtube.com/watch?v=TiK9kUNE67M) <br>
 [9 MÁQUINAS Indispensáveis para sua Gráfica Rápida](https://www.youtube.com/watch?v=zS5NwU70O0g) - [[BASE]] <br>
 [Tinta corante ou Pigmentada](https://www.youtube.com/watch?v=LviVAk5dZjA) - [[BASE]] <br>
 [Saiba quando colocar tinta pigmentada na sua impressora](https://www.youtube.com/watch?v=G-Z1vCFk_nE) - [[BASE]] <br>
