@@ -1,4 +1,4 @@
-**Etiquetas adesivas (tags)**
+**Etiquetas adesivas (Tags)**
 
 **geral**
 
