@@ -14,13 +14,11 @@
 [Gráfica Rápida | Arquivo Gratuito chá revelação, e faca corte em ondas.](https://www.youtube.com/watch?v=h2ylKw9Z2Vc) <br>
 [Produção de MIL adesivos - Papel Couchê, Impressão Laser Konica - Corte Matriz na Bannercut](https://www.youtube.com/watch?v=nd5QP6DpzH4) <br>
 
-
 **Escolar**
 
 [Etiquetas Escolares: Tipo de Papel, impressão, Dicas e Muito Mais](https://www.youtube.com/watch?v=IP88O08KMU0) - [[Base]] <br>
 [Etiqueta Escolar Adesivo Vinil na Jato de tinta](https://www.youtube.com/watch?v=EegLZu0_mHk) <br>
 [ETIQUETAS ESCOLARES LUCRATIVAS 2026](https://www.youtube.com/watch?v=BzYX_Vaxk-8&t=4795s) <br>
-[]() <br>
 
 **Outros**
 
@@ -30,4 +28,3 @@
 [Etiqueta Adesiva em bobina para Confeitaria](https://www.youtube.com/shorts/wdCFgeQnGWk) <br>
 [Impressora para etiquetas e rótulos adesivos](https://www.youtube.com/shorts/KbUjSF0Q5U8) <br>
 [Mentira😳 Fiz um vídeo mostrando ](https://www.youtube.com/shorts/W8mrAqlWeXE) <br>
-[]() <br>
