@@ -28,3 +28,10 @@
 [Etiqueta Adesiva em bobina para Confeitaria](https://www.youtube.com/shorts/wdCFgeQnGWk) <br>
 [Impressora para etiquetas e rótulos adesivos](https://www.youtube.com/shorts/KbUjSF0Q5U8) <br>
 [Mentira😳 Fiz um vídeo mostrando ](https://www.youtube.com/shorts/W8mrAqlWeXE) <br>
+
+**Adesivos no papel vinil para balões e vidros**
+
+[Adesivos no papel vinil no Vidro](https://www.instagram.com/reel/DXo33ZBjvKH/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) <br>
+[Adesivo Vinil Transparente Impresso na Jato de Tinta - Produção na Gráfica Rápida](https://www.youtube.com/watch?v=GKFZJgOVgBY) <br>
+[Vinil ou Transfer - qual a diferença?!](https://www.youtube.com/watch?v=Pn5ImSmNZ9o) <br>
+[PAPEL ADESIVO - LINHA VINIL ( a prova d’água )](https://www.youtube.com/shorts/Me2TdVpIL1g) <br>
