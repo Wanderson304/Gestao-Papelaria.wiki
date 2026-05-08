@@ -1,5 +1,7 @@
 **Sacolas**
 
+Associado a [Embalagens](https://github.com/Wanderson304/Gestao-Papelaria/wiki/Embalagens) <br>
+
 [TUDO O QUE VOCÊ PRECISA SABER SOBRE SACOLA DE PAPEL PERSONALIZADA](https://www.youtube.com/watch?v=xYBZ-hOcUWY) <br>
 [Passo a passo de Sacola Personalizada Grande na horizontal com Folha A4](https://www.youtube.com/watch?v=buVbHuyg1Cs) <br>
 [Como fazer sacola personalizada com sua marca e saco delivery](https://www.youtube.com/watch?v=pzqktQnspe8) <br>
