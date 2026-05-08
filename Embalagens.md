@@ -17,6 +17,11 @@ Associado a [Sacolas](https://github.com/Wanderson304/Gestao-Papelaria/wiki/Saco
 [Dalpack](https://www.dalpack.com.br/) - Verificar compra no atacado <br>
 [NZB Embalagens](https://www.nzbembalagens.com.br) - Verificar compra no atacado <br>
 
+
+**Outros**
+
+[COMO FAZER SACOLA E SACO PERSONALIZADOS PARA DELIVERY COM SUA MARCA | Carimbos de logomarca](https://www.youtube.com/watch?v=5QOa6oEC_Es) <br>
+
 **Máquinas**
 
 ????
