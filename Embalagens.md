@@ -24,4 +24,5 @@ Associado a [Sacolas](https://github.com/Wanderson304/Gestao-Papelaria/wiki/Saco
 
 **Máquinas**
 
+[Carimbo Andrômeda]](https://www.carimboandromeda.com.br/) - [[BASE]] <br>
 [Carimbo Andrômeda](https://www.instagram.com/carimboandromeda?igsh=MXZ4cHp3dWNra20zNg%3D%3D) Compra de carimbo para sacolas - [[BASE]] <br>
