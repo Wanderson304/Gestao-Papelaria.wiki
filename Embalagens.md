@@ -5,6 +5,7 @@ Associado a [Sacolas](https://github.com/Wanderson304/Gestao-Papelaria/wiki/Saco
 - Sacolas de Papel
 - Caixas personalizadas
 - Caixa de papelão <br>
+- Caixa para Bolo <br>
 - Sacos para pastel <br>
 - Sacos em geral <br>
 
