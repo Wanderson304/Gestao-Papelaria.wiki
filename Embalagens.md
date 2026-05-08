@@ -2,6 +2,8 @@
 
 Associado a [Sacolas](https://github.com/Wanderson304/Gestao-Papelaria/wiki/Sacolas) <br>
 
+Obs. Fazer impressão em Impressoras  Epson WorkForce C5810 <br>
+
 - Sacolas de Papel
 - Caixas personalizadas
 - Caixa de papelão <br>
@@ -28,6 +30,7 @@ Associado a [Sacolas](https://github.com/Wanderson304/Gestao-Papelaria/wiki/Saco
 
 [1 Mil Sacolas Kraft Delivery Personalizada na Impressora - Passo a Passo](https://www.youtube.com/watch?v=jKn2OlC8nyo) - [[BASE]] <br>
 [Como Ganhar Dinheiro Imprimindo Sacolas Kraft na Epson WorkForce (Passo a Passo Real](https://www.youtube.com/watch?v=LPweoJfd_D8) - [[BASE]] <br>
+[Impressão em sacola kraft - Epson WorkForce C5810](https://www.youtube.com/watch?v=Ccy2crADlaI) <br>
 
 [Carimbo Andrômeda]](https://www.carimboandromeda.com.br/) - [[BASE]] <br>
 [Carimbo Andrômeda](https://www.instagram.com/carimboandromeda?igsh=MXZ4cHp3dWNra20zNg%3D%3D) Compra de carimbo para sacolas - [[BASE]] <br>
