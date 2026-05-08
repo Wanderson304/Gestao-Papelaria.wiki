@@ -1,7 +1,8 @@
 **Embalagens**
 
-Associado a []() <br>
+Associado a [Sacolas](https://github.com/Wanderson304/Gestao-Papelaria/wiki/Sacolas) <br>
 
+- Sacolas de Papel
 - Caixas personalizadas
 - Caixa de papelão <br>
 - Sacos para pastel <br>
