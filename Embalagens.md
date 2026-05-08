@@ -15,6 +15,7 @@ Associado a [Sacolas](https://github.com/Wanderson304/Gestao-Papelaria/wiki/Saco
 [Paper Bag](https://www.paperbag.com.br/) <br>
 [Bela cor embalagens](https://belacorembalagens.com.br/sacolas-de-papel) <br>
 [Dalpack](https://www.dalpack.com.br/) - Verificar compra no atacado <br>
+[NZB Embalagens](https://www.nzbembalagens.com.br) - Verificar compra no atacado <br>
 
 **Máquinas**
 
