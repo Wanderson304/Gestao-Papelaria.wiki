@@ -27,4 +27,4 @@
 
 **Outros**
 
-[Suporte compact laminadoras](https://www.bellydecore.com.br/suporte-compact-laminadoras-a3-mazzillinaganocetro/prod-10400879/) <br>
+[Suporte compact laminadoras](https://www.bellydecore.com.br/suporte-compact-laminadoras-a3-mazzillinaganocetro/prod-10400879/) - [[Comprar]] <br>
