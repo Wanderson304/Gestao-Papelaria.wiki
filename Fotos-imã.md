@@ -1,4 +1,4 @@
-**Foros imã**
+**Fotos imã**
 
 _**Papel foto**_
 
