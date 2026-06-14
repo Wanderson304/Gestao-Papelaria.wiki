@@ -2,7 +2,7 @@
 
 [Passo a passo de como fazer carimbo do zero + preços](https://www.youtube.com/watch?v=v2cQTMnJk1g) <br>
 [Como fazer carimbo online](https://www.youtube.com/watch?v=I0FnL8uRKAI) <br>
-[Curso de Fabricação de Carimbos](https://infomegashop.com.br/curso-de-fabricacao-de-carimbos-passo-a-passo) <br>
+[Curso de Fabricação de Carimbos](https://hotmart.com/pt-br/marketplace/produtos/curso-para-fabricar-carimbos/W96912152B) <br>
 
 **Outros**
 
